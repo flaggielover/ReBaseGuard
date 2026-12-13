@@ -57,6 +57,7 @@ ALLOWED_PATHS = {
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
     "docs/releases/LICENSING_READINESS.md",
+    "docs/STATUS_INDEX.md",
     "docs/releases/PUBLICATION_REMAINDERS.md",
     "docs/releases/publication-requirements.txt",
     "docs/releases/tests/test_presentation_baseline.py",

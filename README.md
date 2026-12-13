@@ -93,7 +93,7 @@ converts an earlier `PARTIAL` or `FAIL` into a pass.
 | Line | Successors | Recorded outcome |
 |---|---|---|
 | P4 | P4X, P4Y pilots 1-4, P4Z/P4ZA/P4ZB | P4 remains `PARTIAL`; `P4Z = CLOSED` and the P4 scientific line is `CLOSED_BY_LATER_SUCCESSOR`; see below |
-| P5 | P5X -> P5Y -> O9 -> PS1 | P5 remains `PARTIAL`; PS1 is the current frontier |
+| P5 | P5X -> P5Y -> O9 -> PS1 | P5 remains `PARTIAL`; PS1 was the frontier at this snapshot; for later branches see [`docs/STATUS_INDEX.md`](docs/STATUS_INDEX.md) |
 | P6 | P6R -> P6R2 -> P6R2b | Literal-closure repairs within P6's adjudicated scope |
 | P8 | P8R | Temporal-integrity repair lineage, `CLOSED`; P8 remains `FAIL` |
 | P9 | P9R | Synthesis repair lineage, `CLOSED`; P9 remains `PARTIAL` |
@@ -185,6 +185,10 @@ The old 316-cell SR campaign and its cell-313 failure remain immutable
 historical evidence. PS1 does not claim them.
 
 ## Current frontier: the PS1 successor
+
+> This section describes `main` as published on 2026-09-13. Later research,
+> including the K1-K4 closures and the Cell 306-309 work, lives on unmerged
+> branches listed in the [cross-branch status index](docs/STATUS_INDEX.md).
 
 PS1 is a **new additive K1 SR successor campaign**, declared behind a pre-result
 temporal anchor. It defines a 369-cell SR universe over the same domain, same
